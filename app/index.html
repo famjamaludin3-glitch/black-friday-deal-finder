@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DealHound — Black Friday, checked.</title>
+    <meta
+      name="description"
+      content="22 real Black Friday deals, each price-checked by an agent on 28 Nov 2026, with a verdict on whether the deal is really a deal."
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="#/">DealHound<span class="brand-dot">.</span></a>
+        <p class="tagline">Black Friday, checked. Every price on this page was
+        read by an agent in a deals source that names the store — and every
+        deal carries a verdict on whether it is really a deal.</p>
+        <div class="meta">
+          <span id="count-line">22 deals · 4 stores</span>
+          <span id="checked-line">Prices checked 28 Nov 2026, 18:45 UTC</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="controls" aria-label="Find deals">
+        <input
+          id="search"
+          type="search"
+          placeholder="Search a product — try “AirPods” or “TV”…"
+          autocomplete="off"
+        />
+        <div class="filters">
+          <label>Category
+            <select id="filter-category">
+              <option value="">All categories</option>
+            </select>
+          </label>
+          <label>Store
+            <select id="filter-store">
+              <option value="">All stores</option>
+            </select>
+          </label>
+          <label>Discount
+            <select id="filter-discount">
+              <option value="0">Any discount</option>
+              <option value="25">25% off or more</option>
+              <option value="40">40% off or more</option>
+              <option value="50">50% off or more</option>
+            </select>
+          </label>
+          <label>Sort
+            <select id="sort">
+              <option value="discount">Biggest discount first</option>
+              <option value="saving">Biggest saving first</option>
+              <option value="price">Lowest price first</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <p class="legend" aria-label="How the verdicts work">
+        <span><b class="sig new-low">NEW LOW</b> lowest price reported this season</span>
+        <span><b class="sig strong">STRONG PRICE</b> a deep cut on a real usual price</span>
+        <span><b class="sig routine">ROUTINE SALE</b> real, but small — or the value is stock, not the cut</span>
+      </p>
+
+      <section id="results" aria-live="polite"></section>
+      <section id="detail" hidden></section>
+
+      <footer class="foot">
+        <p>How this board was built: an agent read The Shortcut's Black
+        Friday deals roundup on 28 Nov 2026 and copied each product, store,
+        sale price, usual price and store link exactly as that source showed
+        them. No price here was invented, and no deal is listed without a
+        store link. Prices change fast and stock runs out — check the store
+        page before you buy.</p>
+        <p class="source" id="source-line"></p>
+      </footer>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
